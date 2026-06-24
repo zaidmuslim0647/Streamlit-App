@@ -20,6 +20,17 @@ def fetch_items(done_filter=None):
 st.set_page_config(page_title="Todo App", page_icon="")
 st.title("Todo List")
 
+# --- Sidebar stats ---
+with st.sidebar:
+    st.header("Stats")
+    try:
+        stats = requests.get(f"{API_URL}/stats", timeout=5).json()
+        st.metric("Total", stats["total"])
+        st.metric("Done", stats["done"])
+        st.metric("Pending", stats["pending"])
+    except Exception:
+        st.warning("Could not load stats.")
+
 # --- Add new item ---
 st.subheader("Add a new item")
 with st.form("add_form", clear_on_submit=True):
