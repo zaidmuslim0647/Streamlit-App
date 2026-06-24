@@ -65,3 +65,14 @@ def delete_item(item_id: int):
         raise HTTPException(status_code=404, detail="Item not found")
     deleted = todos.pop(item_id)
     return {"message": "Deleted", "item": deleted}
+
+
+@app.get("/stats")
+def get_stats():
+    all_items = list(todos.values())
+    done = sum(1 for i in all_items if i["done"])
+    return {
+        "total": len(all_items),
+        "done": done,
+        "pending": len(all_items) - done,
+    }
