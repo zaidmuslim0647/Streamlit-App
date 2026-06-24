@@ -4,9 +4,12 @@ import requests
 API_URL = "http://backend:8000"
 
 
-def fetch_items():
+def fetch_items(done_filter=None):
     try:
-        r = requests.get(f"{API_URL}/items", timeout=5)
+        params = {}
+        if done_filter is not None:
+            params["done"] = done_filter
+        r = requests.get(f"{API_URL}/items", params=params, timeout=5)
         r.raise_for_status()
         return r.json()
     except Exception as e:
@@ -41,7 +44,9 @@ st.divider()
 
 # --- List items ---
 st.subheader("All Items")
-items = fetch_items()
+filter_choice = st.radio("Filter", ["All", "Pending", "Done"], horizontal=True)
+done_filter = None if filter_choice == "All" else (filter_choice == "Done")
+items = fetch_items(done_filter)
 
 if not items:
     st.info("No items yet. Add one above!")

@@ -26,8 +26,11 @@ def root():
 
 
 @app.get("/items")
-def list_items():
-    return list(todos.values())
+def list_items(done: Optional[bool] = None):
+    items = list(todos.values())
+    if done is not None:
+        items = [i for i in items if i["done"] == done]
+    return items
 
 
 @app.post("/items", status_code=201)
