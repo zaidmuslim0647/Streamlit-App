@@ -1,0 +1,17 @@
+Set up the HuggingFace Open ASR Leaderboard evaluation framework on this machine and 
+run a benchmark comparing three STT models on the Earnings22 dataset only.
+
+Models to test:
+1. faster-whisper large-v3 with INT8 quantization (compute_type=int8_float16)
+2. faster-whisper large-v3 with FP16 (compute_type=float16)
+3. distil-whisper large-v3 (via faster-whisper backend)
+
+Steps:
+1. Clone https://github.com/huggingface/open_asr_leaderboard
+2. Install dependencies with pip (use --break-system-packages flag)
+3. Run evaluation for each model on Earnings22 test split only
+4. Collect WER and RTFx per model into a single summary table at the end
+
+Use CUDA device. Models will auto-download from HuggingFace on first run.
+Note: Earnings22 dataset may require HuggingFace login — if it does, tell me 
+and I'll provide a token.

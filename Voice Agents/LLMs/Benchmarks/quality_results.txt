@@ -1,0 +1,69 @@
+======================================================================
+LLM QUALITY BENCHMARK RESULTS
+Run at : 2026-06-30 17:57:05
+Models : qwen2.5:14b, llama3.1:8b, llama3:latest
+Tasks  : ifeval,mmlu_pro
+======================================================================
+
+IFEval — Instruction Following
+  Limits: 40 prompts per model
+  Model                    Prompt-strict   Instr-strict   Prompt-loose
+  ──────────────────────────────────────────────────────────────────
+  qwen2.5:14b                     82.5%          85.7%          80.0%
+  llama3.1:8b                     70.0%          79.4%          72.5%
+  llama3:latest                   60.0%          71.4%          67.5%
+
+MMLU-Pro — Knowledge & Reasoning (10-choice, 5-shot)
+  Limits: 5 questions per category × 14 categories
+  Model                     Accuracy
+  ──────────────────────────────────
+  qwen2.5:14b                 64.3%
+    mmlu pro biology              60.0%
+    mmlu pro business             80.0%
+    mmlu pro chemistry            100.0%
+    mmlu pro computer science     40.0%
+    mmlu pro economics            60.0%
+    mmlu pro engineering          100.0%
+    mmlu pro health               60.0%
+    mmlu pro history              40.0%
+    mmlu pro law                  0.0%
+    mmlu pro math                 60.0%
+    mmlu pro other                80.0%
+    mmlu pro philosophy           60.0%
+    mmlu pro physics              80.0%
+    mmlu pro psychology           80.0%
+  
+  llama3.1:8b                 52.9%
+    mmlu pro biology              40.0%
+    mmlu pro business             80.0%
+    mmlu pro chemistry            60.0%
+    mmlu pro computer science     60.0%
+    mmlu pro economics            20.0%
+    mmlu pro engineering          80.0%
+    mmlu pro health               80.0%
+    mmlu pro history              40.0%
+    mmlu pro law                  0.0%
+    mmlu pro math                 60.0%
+    mmlu pro other                80.0%
+    mmlu pro philosophy           60.0%
+    mmlu pro physics              40.0%
+    mmlu pro psychology           40.0%
+  
+  
+  llama3:latest               40.0%
+    mmlu pro biology              60.0%
+    mmlu pro business             40.0%
+    mmlu pro chemistry            0.0%
+    mmlu pro computer science     40.0%
+    mmlu pro economics            20.0%
+    mmlu pro engineering          80.0%
+    mmlu pro health               80.0%
+    mmlu pro history              40.0%
+    mmlu pro law                  0.0%
+    mmlu pro math                 20.0%
+    mmlu pro other                100.0%
+    mmlu pro philosophy           20.0%
+    mmlu pro physics              40.0%
+    mmlu pro psychology           20.0%
+
+======================================================================

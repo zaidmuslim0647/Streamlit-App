@@ -1,0 +1,148 @@
+
+============================================================
+Benchmarking: qwen2.5:14b
+============================================================
+
+  Prompt: trivial_factual
+    Warming up...
+    Run 1: TTFT=99.2ms  tok/s=92.4  total=186.5ms
+    Run 2: TTFT=89.9ms  tok/s=92.5  total=177.2ms
+    Run 3: TTFT=92.8ms  tok/s=92.3  total=179.6ms
+    Run 4: TTFT=92.6ms  tok/s=92.5  total=179.9ms
+    Run 5: TTFT=93.4ms  tok/s=92.5  total=180.7ms
+    Run 6: TTFT=90.1ms  tok/s=92.4  total=177.5ms
+    --> median TTFT: 92.7ms | median tok/s: 92.5
+
+  Prompt: short_summary
+    Warming up...
+    Run 1: TTFT=96.0ms  tok/s=81.6  total=765.6ms
+    Run 2: TTFT=103.4ms  tok/s=81.3  total=938.2ms
+    Run 3: TTFT=87.0ms  tok/s=81.8  total=802.9ms
+    Run 4: TTFT=94.0ms  tok/s=81.9  total=759.9ms
+    Run 5: TTFT=87.4ms  tok/s=82.0  total=764.9ms
+    Run 6: TTFT=97.4ms  tok/s=81.8  total=801.0ms
+    --> median TTFT: 95.0ms | median tok/s: 81.8
+
+  Prompt: multi_turn_context
+    Warming up...
+    Run 1: TTFT=89.6ms  tok/s=83.0  total=478.8ms
+    Run 2: TTFT=90.9ms  tok/s=83.3  total=466.8ms
+    Run 3: TTFT=88.4ms  tok/s=83.0  total=490.3ms
+    Run 4: TTFT=104.6ms  tok/s=83.0  total=397.3ms
+    Run 5: TTFT=93.6ms  tok/s=83.0  total=460.0ms
+    Run 6: TTFT=96.9ms  tok/s=82.7  total=476.6ms
+    --> median TTFT: 92.2ms | median tok/s: 83.0
+
+============================================================
+Benchmarking: glm-4.7-flash:latest
+============================================================
+
+  Prompt: trivial_factual
+    Warming up...
+    Run 1: TTFT=2107.2ms  tok/s=112.9  total=2176.8ms
+    Run 2: TTFT=1293.1ms  tok/s=112.6  total=1363.7ms
+    Run 3: TTFT=1900.2ms  tok/s=112.1  total=1970.7ms
+    Run 4: TTFT=1952.4ms  tok/s=112.8  total=2022.4ms
+    Run 5: TTFT=2327.9ms  tok/s=112.4  total=2399.1ms
+    Run 6: TTFT=2336.8ms  tok/s=112.7  total=2407.1ms
+    --> median TTFT: 2029.8ms | median tok/s: 112.7
+
+  Prompt: short_summary
+    Warming up...
+    Run 1: TTFT=6993.6ms  tok/s=110.0  total=7397.4ms
+    Run 2: TTFT=6844.2ms  tok/s=109.9  total=7219.4ms
+    Run 3: TTFT=5790.7ms  tok/s=110.3  total=6091.8ms
+    Run 4: TTFT=5636.2ms  tok/s=110.4  total=5969.4ms
+    Run 5: TTFT=9680.5ms  tok/s=109.7  total=10042.1ms
+    Run 6: TTFT=6877.4ms  tok/s=109.8  total=7284.0ms
+    --> median TTFT: 6860.8ms | median tok/s: 110.0
+
+  Prompt: multi_turn_context
+    Warming up...
+    Run 1: TTFT=3249.3ms  tok/s=110.4  total=3485.1ms
+    Run 2: TTFT=3994.5ms  tok/s=110.1  total=4199.4ms
+    Run 3: TTFT=4233.6ms  tok/s=110.0  total=4703.5ms
+    Run 4: TTFT=3301.5ms  tok/s=110.5  total=3598.9ms
+    Run 5: TTFT=5010.1ms  tok/s=109.9  total=5705.5ms
+    Run 6: TTFT=5980.6ms  tok/s=109.8  total=6657.6ms
+    --> median TTFT: 4114.1ms | median tok/s: 110.0
+
+============================================================
+Benchmarking: llama3.1:8b
+============================================================
+
+  Prompt: trivial_factual
+    Warming up...
+    Run 1: TTFT=92.0ms  tok/s=222.4  total=105.5ms
+    Run 2: TTFT=100.9ms  tok/s=221.4  total=114.3ms
+    Run 3: TTFT=97.1ms  tok/s=221.9  total=110.5ms
+    Run 4: TTFT=96.7ms  tok/s=167.0  total=145.2ms
+    Run 5: TTFT=104.1ms  tok/s=222.0  total=117.5ms
+    Run 6: TTFT=106.1ms  tok/s=167.3  total=154.6ms
+    --> median TTFT: 99.0ms | median tok/s: 221.7
+
+  Prompt: short_summary
+    Warming up...
+    Run 1: TTFT=99.0ms  tok/s=145.4  total=646.5ms
+    Run 2: TTFT=97.3ms  tok/s=145.6  total=607.8ms
+    Run 3: TTFT=101.5ms  tok/s=145.4  total=577.7ms
+    Run 4: TTFT=97.4ms  tok/s=144.9  total=666.7ms
+    Run 5: TTFT=101.7ms  tok/s=145.5  total=605.1ms
+    Run 6: TTFT=94.5ms  tok/s=145.6  total=535.3ms
+    --> median TTFT: 98.2ms | median tok/s: 145.4
+
+  Prompt: multi_turn_context
+    Warming up...
+    Run 1: TTFT=94.8ms  tok/s=148.0  total=328.5ms
+    Run 2: TTFT=96.3ms  tok/s=146.6  total=408.8ms
+    Run 3: TTFT=95.5ms  tok/s=150.5  total=250.7ms
+    Run 4: TTFT=102.6ms  tok/s=147.4  total=365.3ms
+    Run 5: TTFT=102.6ms  tok/s=146.9  total=380.2ms
+    Run 6: TTFT=99.6ms  tok/s=147.1  total=369.3ms
+    --> median TTFT: 97.9ms | median tok/s: 147.2
+
+============================================================
+Benchmarking: llama3:latest
+============================================================
+
+  Prompt: trivial_factual
+    Warming up...
+    Run 1: TTFT=390.8ms  tok/s=176.2  total=436.9ms
+    Run 2: TTFT=105.7ms  tok/s=176.0  total=152.0ms
+    Run 3: TTFT=102.6ms  tok/s=173.5  total=149.4ms
+    Run 4: TTFT=102.4ms  tok/s=179.2  total=147.8ms
+    Run 5: TTFT=102.9ms  tok/s=177.6  total=148.6ms
+    Run 6: TTFT=95.0ms  tok/s=179.1  total=140.4ms
+    --> median TTFT: 102.8ms | median tok/s: 176.9
+
+  Prompt: short_summary
+    Warming up...
+    Run 1: TTFT=100.6ms  tok/s=158.4  total=475.6ms
+    Run 2: TTFT=99.1ms  tok/s=157.7  total=608.8ms
+    Run 3: TTFT=96.7ms  tok/s=157.7  total=570.8ms
+    Run 4: TTFT=100.6ms  tok/s=157.7  total=548.6ms
+    Run 5: TTFT=98.3ms  tok/s=157.7  total=572.2ms
+    Run 6: TTFT=95.7ms  tok/s=157.8  total=582.3ms
+    --> median TTFT: 98.7ms | median tok/s: 157.7
+
+  Prompt: multi_turn_context
+    Warming up...
+    Run 1: TTFT=101.0ms  tok/s=160.0  total=325.9ms
+    Run 2: TTFT=97.7ms  tok/s=172.0  total=162.6ms
+    Run 3: TTFT=97.0ms  tok/s=166.0  total=201.4ms
+    Run 4: TTFT=107.7ms  tok/s=159.7  total=356.9ms
+    Run 5: TTFT=102.1ms  tok/s=161.3  total=285.7ms
+    Run 6: TTFT=99.1ms  tok/s=160.5  total=321.6ms
+    --> median TTFT: 100.0ms | median tok/s: 160.9
+
+Full results written to llm_benchmark_results.csv
+
+======================================================================
+SUMMARY (medians across all prompts, excluding warmup)
+======================================================================
+Model                 Med TTFT (ms)   Med tok/s   Med total (ms)  
+----------------------------------------------------------------------
+qwen2.5:14b           93.1            83.0        471.7           
+glm-4.7-flash:latest  4114.1          110.3       4451.4          
+llama3.1:8b           98.2            147.2       367.3           
+llama3:latest         100.6           160.9       323.8           
